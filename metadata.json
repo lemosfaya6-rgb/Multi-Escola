@@ -1,0 +1,8 @@
+{
+  "name": "Plataforma Escolar Digital Angola",
+  "description": "Uma plataforma robusta para gestão multi-escolas em Angola, com assistente de IA, gestão de turmas, notas, mensagens e sistema de pagamentos.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
